@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"name": "Root (Docs & Agents)",
+			"path": "."
+		},
+		{
+			"name": "Helmet TX (Sensors)",
+			"path": "firmware_helmet_tx"
+		},
+		{
+			"name": "Wrist RX (Display)",
+			"path": "firmware_wrist_rx"
+		}
+	],
+	"settings": {}
+}
